@@ -9,7 +9,7 @@
 |PIVX:         | DQq2qeny1TveZDcZFWwQVGdKchFGtzeieU                                                                           | None            |
 |Ripple:       | rLHzPsX6oXkzU2qL12kHCH8G8cnZv1rBJh<br />Destination Tag: 2357564055                                          | None            |
 |Monero:       | 86GD8GuEagQ1GqUJGwAecBgHbSnNLA95ZRjp38wHa6bYgoPsmPVd8<br />&#8618;w69gt8ZYMpp1JcDiirK9bo3DGvLEzuuH9R41CqRMcw | None            |
-|Lumen (Stellar Muxed):| MA5XIGA5C7QTPTWXQHY6MCJRMTRZDOSHR6EFIBNDQTCQHG262N4GGF3U3FPFONKV4LJGY                                | 25.00000 XLM    |
+|Lumen (Stellar Muxed):| MA5XIGA5C7QTPTWXQHY6MCJRMTRZDOSHR6EFIBNDQTCQH<br />&#8618;G262N4GGF3U3FPFONKV4LJGY                   | 25.00000 XLM    |
 |Dogecoin:     | DR3hTKqYdH7xN1Fui9d5gbN1QtqaRjNBFh                                                                           | None            |
 |Namecoin:     | N43BzmvAkFLDfK1bujk44PuNjnW3h92Jxd                                                                           | None            |
 
